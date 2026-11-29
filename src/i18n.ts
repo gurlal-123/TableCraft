@@ -1,0 +1,62 @@
+export type LangCode = 'en' | 'hi' | 'es';
+
+export const TRANSLATIONS: Record<LangCode, Record<string, string>> = {
+  en: {
+    dashboard: 'Dashboard',
+    pos: 'POS Billing',
+    orders: 'Orders & Kitchen',
+    customers: 'Customer CRM',
+    inventory: 'Inventory',
+    staff: 'Staff & Shifts',
+    marketing: 'Marketing & QR',
+    reports: 'Reports',
+    ai: 'Local AI',
+    settings: 'Settings',
+    salesToday: 'Sales Today',
+    ordersToday: 'Orders Today',
+    activeCustomers: 'Active Guests',
+    kitchenQueue: 'Kitchen Queue',
+    newOrder: 'New POS Order',
+    signOut: 'Lock / Sign Out',
+  },
+  hi: {
+    dashboard: 'डैशबोर्ड',
+    pos: 'पीओएस बिलिंग',
+    orders: 'ऑर्डर और किचन',
+    customers: 'ग्राहक CRM',
+    inventory: 'इन्वेंटरी',
+    staff: 'स्टाफ और शिफ्ट',
+    marketing: 'मार्केटिंग और QR',
+    reports: 'रिपोर्ट्स',
+    ai: 'लोकल AI',
+    settings: 'सेटिंग्स',
+    salesToday: 'आज की बिक्री',
+    ordersToday: 'आज के ऑर्डर',
+    activeCustomers: 'सक्रिय ग्राहक',
+    kitchenQueue: 'किचन कतार',
+    newOrder: 'नया ऑर्डर',
+    signOut: 'लॉक / लॉग आउट',
+  },
+  es: {
+    dashboard: 'Panel',
+    pos: 'Caja POS',
+    orders: 'Pedidos y Cocina',
+    customers: 'Clientes CRM',
+    inventory: 'Inventario',
+    staff: 'Personal',
+    marketing: 'Marketing y QR',
+    reports: 'Reportes',
+    ai: 'IA Local',
+    settings: 'Ajustes',
+    salesToday: 'Ventas Hoy',
+    ordersToday: 'Pedidos Hoy',
+    activeCustomers: 'Clientes Activos',
+    kitchenQueue: 'Cola Cocina',
+    newOrder: 'Nuevo Pedido',
+    signOut: 'Bloquear / Salir',
+  },
+};
+
+export function t(lang: LangCode, key: string): string {
+  return TRANSLATIONS[lang]?.[key] || TRANSLATIONS.en[key] || key;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "TableCraft",
+  "description": "Offline-first Restaurant CRM, POS, Kitchen Display, Inventory, and Local AI Operations Suite powered by SQLite.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}

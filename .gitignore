@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+dist-electron/
+release/
+data/
+coverage/
+.DS_Store
+*.log
+vendor-sales-ledger.csv
+.env*
+!.env.example
